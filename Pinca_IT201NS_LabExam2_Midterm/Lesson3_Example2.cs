@@ -235,6 +235,6 @@ public partial class Lesson3_Example2 : Form
     {
         double.TryParse(cashrenderedtxtbox.Text, out cash_rendered);
         change = cash_rendered - discounted_amt;
-        changetxtbox.Text = Math.Round(change, 2).ToString();
+        changetxtbox.Text = Math.Round(change, 2).ToString(); //my own code cuz calculate need func
     }
 }
