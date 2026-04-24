@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pinca_IT201NS_LabExam2_Midterm", "Pinca_IT201NS_LabExam2_Midterm\Pinca_IT201NS_LabExam2_Midterm.csproj", "{002AEDA8-C5E2-4074-BF01-44FE35962C7F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{002AEDA8-C5E2-4074-BF01-44FE35962C7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{002AEDA8-C5E2-4074-BF01-44FE35962C7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{002AEDA8-C5E2-4074-BF01-44FE35962C7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{002AEDA8-C5E2-4074-BF01-44FE35962C7F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E85D7A7E-968E-4135-81AB-6CEC4CB8915C}
+	EndGlobalSection
+EndGlobal
